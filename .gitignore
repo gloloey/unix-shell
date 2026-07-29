@@ -1,0 +1,7 @@
+*.o
+tsh
+myspin
+mysplit
+mystop
+myint
+*.out
